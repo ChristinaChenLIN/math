@@ -36,6 +36,13 @@
     .education li { padding: .35rem 0; }
     .education .dates { display: inline-block; min-width: 9rem; color: var(--muted); }
     @media print { nav { display: none; } header { padding-top: 0; } .papers li { break-inside: avoid; } }
+    .profile { display: grid; grid-template-columns: minmax(0, 1fr) 10rem; gap: 1.5rem; align-items: center; }
+    .portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 33% center; border-radius: .55rem; }
+    .cats-photo { display: block; width: min(100%, 22rem); height: auto; border-radius: .55rem; }
+    @media (max-width: 36rem) {
+      .profile { grid-template-columns: 1fr; gap: .85rem; }
+      .portrait { width: 9rem; }
+    }
   </style>
 </head>
 <body>
@@ -44,14 +51,18 @@
       <a href="#research">Research Interests</a>
       <a href="#education">Education</a>
       <a href="#papers">Papers</a>
+      <a href="#cats">May &amp; White</a>
 
     </nav>
     <main>
-      <header>
+      <header class="profile">
+        <div>
         <h1>Chen Lin <span class="name-zh" lang="zh-CN">林辰</span></h1>
         <p class="role">PhD student in mathematics · Nanjing University</p>
         <a href="mailto:chen.lin@smail.nju.edu.cn">chen.lin@smail.nju.edu.cn</a>
         <p class="intro">I am a PhD student in the School of Mathematics at Nanjing University, advised by <a href="https://math.nju.edu.cn/jzyg/apypl/20240321/i261777.html">Professor Xuejun Guo</a>. I am currently visiting the National University of Singapore, hosted by <a href="https://blog.nus.edu.sg/matzhlei/">Professor Lei Zhang</a>.</p>
+        </div>
+        <img class="portrait" src="e1b07a1518e2f7abd0c47b937879129d.webp" alt="Chen Lin smiling by the waterfront at night">
       </header>
       <section id="research">
         <h2>Research Interests</h2>
@@ -108,6 +119,11 @@
   <p class="links"><a href="https://arxiv.org/abs/2412.14792">arXiv:2412.14792</a></p>
 </li>
 </ul>
+      </section>
+      <section id="cats">
+        <h2>May &amp; White</h2>
+        <p>Meet my cats, May and White. They are both over ten years old.</p>
+        <img class="cats-photo" src="5a4ae748694392a6455bb8492d9ac6c1.webp" width="936" height="937" loading="lazy" alt="Chen Lin holding May and White">
       </section>
     </main>
   </div>
